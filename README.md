@@ -1,11 +1,10 @@
-
 # 👋 Hey, moi c'est Yuyu (Zyumie) !
 
 **🎮 Créatrice de contenu · 💻 Développeuse indépendante · 🛠️ Créatrice d'outils & plugins**
 
 Bienvenue sur mon GitHub ! 💜
 
-Je suis une créatrice passionnée par le développement, les jeux vidéo et la création d'expériences interactives. Je conçois principalement des plugins Minecraft en Java, des outils Unity/C# et des projets open source autour de mes centres d'intérêt.
+Je suis une créatrice passionnée par le développement, les jeux vidéo et la création d'expériences interactives. Je conçois principalement des plugins Minecraft et Hytale en Java, des outils Unity/C# et des projets open source autour de mes centres d'intérêt.
 
 J'aime partir d'une idée, construire une solution concrète, la tester et l'améliorer progressivement.
 
@@ -14,7 +13,7 @@ J'aime partir d'une idée, construire une solution concrète, la tester et l'am�
 ## 💜 À propos de moi
 
 - 🎥 **Création de contenu :** Minecraft, VRChat et découvertes vidéoludiques.
-- ☕ **Développement Java :** plugins Minecraft, mécaniques de gameplay, systèmes de boss et outils d'administration.
+- ☕ **Développement Java :** plugins Minecraft et Hytale, mécaniques de gameplay, systèmes de boss et outils d'administration.
 - 🥽 **Unity & VRChat :** outils Editor, personnalisation et optimisation d'avatars.
 - 🧩 **Développement d'outils :** automatisation et amélioration de workflows.
 - 🌐 **Open source :** partage de projets, documentation et maintenance.
@@ -28,6 +27,7 @@ J'aime partir d'une idée, construire une solution concrète, la tester et l'am�
 |---|---|
 | Langages | Java, C# |
 | Minecraft | Paper, Purpur, Spigot |
+| Hytale | Hytale Modding, Java 25 |
 | Build & développement | Gradle, Git, GitHub |
 | 3D & VR | Unity, VRChat |
 | IDE | IntelliJ IDEA, Eclipse, Visual Studio |
@@ -36,6 +36,10 @@ J'aime partir d'une idée, construire une solution concrète, la tester et l'am�
 ---
 
 ## 🚀 Projets principaux
+
+### 🌌 Hytale — Mods & systèmes
+
+- **[MegaChest Ultimate](https://github.com/Zyumie/MegaChest-Ultimate)** — Mod open source pour Hytale proposant un système de stockage évolutif avec 8 paliers de coffres, de Copper à Onyxium. Interface personnalisée avec défilement vertical, gestion du stockage et de l'inventaire du joueur, et jusqu'à **576 emplacements**.
 
 ### 🥽 Unity & VRChat
 
