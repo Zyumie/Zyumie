@@ -154,8 +154,6 @@
 
 <a href="https://github.com/Zyumie?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-344B68?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
 
-*Le graphe de contributions natif et l'activité détaillée restent affichés directement par GitHub sur le profil.*
-
 </div>
 
 ---
