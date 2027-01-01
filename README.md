@@ -64,7 +64,7 @@
       <h3>🌌 Rakonium</h3>
       <sub>MINECRAFT · MMORPG</sub>
       <p>Un univers communautaire orienté Survival MMORPG, construit autour de systèmes de jeu personnalisés et de progression.</p>
-      <a href="[https://github.com/Zyumie](https://github.com/Rakonium)">Voir mes dépôts →</a>
+      <a href="https://github.com/Rakonium">Explorer le projet →</a>
     </td>
   </tr>
 </table>
