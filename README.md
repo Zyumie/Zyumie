@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 <img src="assets/zyumie-banner.svg" alt="Zyumie — Yuyu, développeuse indépendante et créatrice" width="100%" />
@@ -18,14 +20,14 @@
       <h2>Yuyu · Zyumie</h2>
       <strong>Developer & Creator</strong>
       <br />
-      <sub>France · Open source</sub>
+      <sub>France · Independent Developer</sub>
       <br /><br />
       <a href="https://github.com/Zyumie">github.com/Zyumie</a>
     </td>
     <td width="72%" valign="middle">
       <h2>👾 <code>$ whoami</code></h2>
       <p>Je suis <strong>Yuyu</strong>, aussi connue sous le nom de <strong>Zyumie</strong> : créatrice de contenu et développeuse indépendante, passionnée par les jeux vidéo, les outils créatifs et les expériences interactives.</p>
-      <p>Je développe principalement des plugins Minecraft et Hytale en Java, des outils Unity/C# et des projets open source. J'aime transformer une idée en quelque chose de concret : concevoir, tester, corriger, optimiser… puis recommencer.</p>
+      <p>Je développe principalement des plugins Minecraft et Hytale en Java, des outils Unity/C# et des applications personnelles. J'aime transformer une idée en quelque chose de concret : concevoir, tester, corriger, optimiser… puis recommencer.</p>
       <p><strong>Mon approche :</strong> apprendre en construisant, privilégier les solutions utiles et partager ce qui peut servir à la communauté.</p>
     </td>
   </tr>
@@ -34,6 +36,7 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Java-21%20%2F%2025-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3.5-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![CSharp](https://img.shields.io/badge/C%23-Unity-68217A?style=flat-square&logo=unity&logoColor=white)
 ![Minecraft](https://img.shields.io/badge/Minecraft-Paper%20%7C%20Purpur-57A64E?style=flat-square&logo=minecraft&logoColor=white)
 ![Hytale](https://img.shields.io/badge/Hytale-Modding-8B79C6?style=flat-square)
@@ -106,6 +109,34 @@
   </tr>
 </table>
 
+---
+
+## 🧩 Applications & Developer Tools
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📅 <a href="https://github.com/Zyumie/ZyumieCalendarSync">Zyumie Calendar Sync</a></h3>
+      <sub>JAVA · SPRING BOOT · JAVAFX · ANYTYPE</sub>
+      <p>Un calendrier personnel auto-hébergé qui synchronise Anytype avec un serveur Spring Boot, une application desktop JavaFX et une interface web.</p>
+      <ul>
+        <li>Synchronisation bidirectionnelle avec Anytype.</li>
+        <li>File d'attente SQLite pour les opérations hors ligne.</li>
+        <li>Calendrier web avec vues mois, semaine et jour.</li>
+        <li>Déploiement personnel avec Docker, PostgreSQL et Caddy/nginx.</li>
+      </ul>
+      <p><img src="https://img.shields.io/github/stars/Zyumie/ZyumieCalendarSync?style=flat-square&logo=github&label=stars&color=8C83D8" alt="Stars Zyumie Calendar Sync" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛠️ Des outils pensés pour être utiles</h3>
+      <p>Je construis aussi des applications et des utilitaires pour simplifier mes workflows, expérimenter avec de nouvelles technologies et améliorer mes projets existants.</p>
+      <p>Mon objectif reste le même : des outils concrets, maintenables et agréables à utiliser.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
 <details>
   <summary><strong>Voir les autres projets Minecraft</strong></summary>
 
@@ -130,12 +161,16 @@
 
 | Domaine | Technologies |
 |:---|:---|
-| **Langages** | Java 21 / 25 · C# |
+| **Langages** | Java 21 / 25 · C# · JavaScript |
+| **Backend** | Spring Boot · Spring Security · REST API |
+| **Bases de données** | PostgreSQL · SQLite · H2 |
 | **Minecraft** | Paper · Purpur · Spigot |
 | **Hytale** | Hytale Modding · Gradle |
 | **Game / VR** | Unity · VRChat |
+| **Desktop** | JavaFX · jpackage |
 | **Dev tools** | IntelliJ IDEA · Eclipse · Visual Studio · Git |
 | **Création** | OBS Studio · DaVinci Resolve |
+| **Déploiement** | Docker · Caddy · nginx |
 
 </div>
 
@@ -149,6 +184,7 @@
 ![MegaChest stars](https://img.shields.io/github/stars/Zyumie/MegaChest-Ultimate?style=for-the-badge&label=MEGACHEST%20STARS&logo=github&color=8C83D8)
 ![EndBoss stars](https://img.shields.io/github/stars/Zyumie/EndBoss?style=for-the-badge&label=ENDBOSS%20STARS&logo=github&color=78A995)
 ![Avatar Suite stars](https://img.shields.io/github/stars/Zyumie/ZyumieAvatarSuite?style=for-the-badge&label=AVATAR%20SUITE%20STARS&logo=github&color=739BC2)
+![Calendar Sync stars](https://img.shields.io/github/stars/Zyumie/ZyumieCalendarSync?style=for-the-badge&label=CALENDAR%20SYNC%20STARS&logo=github&color=739BC2)
 
 <br /><br />
 
@@ -180,3 +216,4 @@
 <sub>Merci d'être passé sur mon profil — Yuyu / Zyumie</sub>
 
 </div>
+
